@@ -14,7 +14,8 @@ module Mail
       def self.encode(str)
         str
       end
-      
+     
+      Encodings.register('binary', self) 
     end
   end
 end
